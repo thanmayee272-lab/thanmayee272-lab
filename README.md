@@ -2,7 +2,7 @@
 <!-- HEADER -->
 <div align="left">
 
-<img width="287" height="251" alt="image" src="https://github.com/user-attachments/assets/7219bf21-dcaf-4df2-9a8a-2ad14f3d5f82" />
+<img width="187" height="151" alt="image" src="https://github.com/user-attachments/assets/7219bf21-dcaf-4df2-9a8a-2ad14f3d5f82" />
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=9D8CFF&center=true&vCenter=true&width=600&lines=Engineering+Student+%F0%9F%8E%93;Building+Intelligent+Solutions+%F0%9F%A4%96;AI+%7C+Data+%7C+Development+%F0%9F%9A%80;Learning.+Building.+Growing.+%E2%9C%A8" />
