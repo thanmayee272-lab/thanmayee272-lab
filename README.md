@@ -120,12 +120,6 @@
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=thanmayee272-lab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D8CFF&icon_color=00D9FF"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanmayee272-lab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D8CFF"/>
-
-<br/>
-
 <img width="90%" src="https://streak-stats.demolab.com?user=thanmayee272-lab&theme=tokyonight&hide_border=true&background=0D1117&ring=9D8CFF&fire=00D9FF&currStreakLabel=9D8CFF"/>
 
 </div>
