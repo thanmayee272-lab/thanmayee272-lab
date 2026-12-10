@@ -3,7 +3,6 @@
 <div align="center">
 
 <img src=<img width="487" height="451" alt="image" src="https://github.com/user-attachments/assets/7219bf21-dcaf-4df2-9a8a-2ad14f3d5f82" />
- width="180" alt="My AI Robot"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=THANMAYEE&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20AI%20%26%20ML%20Explorer&descSize=18&descAlignY=60" width="100%"/>
 
