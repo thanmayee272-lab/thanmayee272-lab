@@ -1,72 +1,154 @@
 
-<h1 align="center">Hey there, I'm Thanmayee 👋</h1>
-<h3 align="center">Engineering Student | AI & ML Enthusiast | Developer</h3>
+<!-- HEADER -->
+<div align="center">
 
-<p align="center">
-  <a href="https://thanmayee272-lab.github.io/thanmayee-portfolio/">🌐 My Portfolio</a> •
-  <a href="https://www.linkedin.com/in/s-thanmayee-b08205379/">LinkedIn</a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=THANMAYEE&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20AI%20%26%20ML%20Explorer&descSize=18&descAlignY=60" width="100%"/>
 
----
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=9D8CFF&center=true&vCenter=true&width=600&lines=Engineering+Student+%F0%9F%8E%93;Building+Intelligent+Solutions+%F0%9F%A4%96;AI+%7C+Data+%7C+Development+%F0%9F%9A%80;Learning.+Building.+Growing.+%E2%9C%A8" />
+</a>
 
-## 💫 About Me
+<br/>
 
-- 🎓 Engineering student at Atria University
-- 💡 Specializing in Digital Transformation
-- 🤖 Exploring AI, Machine Learning and Data Analytics
-- 🛠️ Building real-world projects with Python and modern technologies
-- 🚦 Currently working on an AI-Based Traffic Analysis & Decision-Support System
-- 🌱 Learning, building, and improving every day
+<a href="https://thanmayee272-lab.github.io/thanmayee-portfolio/">
+<img src="https://img.shields.io/badge/🌐_MY_PORTFOLIO-8B5CF6?style=for-the-badge"/>
+</a>
+<a href="https://www.linkedin.com/in/s-thanmayee-b08205379/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:thanmayee272@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EC4899?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
----
-
-## 💻 Tech Stack
-
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-</p>
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🪐 ABOUT ME
 
-### 🚦 AI-Based Traffic Analysis System
-Computer vision-based traffic analysis to detect congestion, understand vehicle movement, and support better traffic decisions.
+<img align="right" width="220" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+🎓 Engineering student at **Atria University**
+
+💡 Specialization in **Digital Transformation**
+
+🤖 Interested in AI, Machine Learning & Data Analytics
+
+🌍 Building technology that solves real-world problems
+
+🚦 Currently working on AI-based Traffic Analysis & Decision Support
+
+🌱 Constantly learning, experimenting and improving
+
+<br clear="right"/>
+
+---
+
+## ⚡ TECH ARSENAL
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=python,js,html,css,sql&theme=dark"/>
+
+### Frameworks & Tools
+<img src="https://skillicons.dev/icons?i=fastapi,react,vite,git,github,vscode&theme=dark"/>
+
+### Data & AI
+<img src="https://skillicons.dev/icons?i=numpy,pandas,opencv&theme=dark"/>
+
+</div>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%">
+
+### 🚦 CampusFlow
+**AI-Based Traffic Analysis & Decision Support**
+
+- Traffic congestion analysis
+- Vehicle detection and tracking
+- Traffic flow and parking insights
+- Data-driven decision support
+
+</td>
+<td width="50%">
 
 ### 📊 CityPulse
-Data cleaning and transformation using Python, Pandas, and NumPy.
+**Data Analytics & Transformation**
+
+- Data cleaning with Python
+- Pandas and NumPy
+- City and payment data mapping
+- Structured data preparation
+
+</td>
+</tr>
+<tr>
+<td width="50%">
 
 ### 🎓 Student Attendance Tracker
-A full-stack attendance tracking application using FastAPI, SQLite, and React.
+**Full Stack Application**
 
-### 📦 Warehouse Dispatch System
-A backend application featuring authentication, role-based access, and dispatch management.
+- FastAPI backend
+- SQLite database
+- React frontend
+- Attendance management
+
+</td>
+<td width="50%">
+
+### 📦 Warehouse Dispatch
+**Backend & Authentication**
+
+- FastAPI
+- JWT authentication
+- Role-based access control
+- Dispatch management
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📈 GitHub Stats
+## 📊 GITHUB ANALYTICS
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=thanmayee272-lab&show_icons=true&theme=tokyonight"/>
-</p>
+<div align="center">
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanmayee272-lab&layout=compact&theme=tokyonight"/>
-</p>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=thanmayee272-lab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D8CFF&icon_color=00D9FF"/>
 
----
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanmayee272-lab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=9D8CFF"/>
 
-## 🌟 My Goal
+<br/>
 
-To build intelligent, data-driven solutions that solve real-world problems and create meaningful impact through technology.
+<img width="90%" src="https://streak-stats.demolab.com?user=thanmayee272-lab&theme=tokyonight&hide_border=true&background=0D1117&ring=9D8CFF&fire=00D9FF&currStreakLabel=9D8CFF"/>
+
+</div>
 
 ---
 
-<p align="center">
-✨ Thanks for visiting my profile! Let's connect and build something amazing. ✨
-</p>
+## 🌌 MY MINDSET
+
+<div align="center">
+
+> "Turning curiosity into code,  
+> and ideas into intelligent solutions."
+
+**BUILD • LEARN • CREATE • REPEAT**
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243E,50:302B63,100:0F0C29&height=120&section=footer"/>
+
+✨ Thanks for visiting my profile ✨
+
+</div>
