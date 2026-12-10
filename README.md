@@ -6,7 +6,6 @@
  width="180" alt="My AI Robot"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=THANMAYEE&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20AI%20%26%20ML%20Explorer&descSize=18&descAlignY=60" width="100%"/>
-type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=THANMAYEE&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20AI%20%26%20ML%20Explorer&descSize=18&descAlignY=60" width="100%"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=9D8CFF&center=true&vCenter=true&width=600&lines=Engineering+Student+%F0%9F%8E%93;Building+Intelligent+Solutions+%F0%9F%A4%96;AI+%7C+Data+%7C+Development+%F0%9F%9A%80;Learning.+Building.+Growing.+%E2%9C%A8" />
